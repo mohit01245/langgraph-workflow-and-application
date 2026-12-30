@@ -11,13 +11,18 @@ Technologies Used
 - Jupyter Notebook
 
 Projects Covered
-1. Installation and Setup
-2. BMI Workflow
-3. Simple LLM Workflow
-4. Prompt Chaining
-5. Quadratic Equation Workflow
-6. Basic Chatbot
-7. Persistence and Conversation Management
+ 1.⁠ ⁠Installation and Setup
+ 2.⁠ ⁠BMI Workflow
+ 3.⁠ ⁠Simple LLM Workflow
+ 4.⁠ ⁠Prompt Chaining
+ 5.⁠ ⁠Batsman Workflow
+ 6.⁠ ⁠UPSC Easy Workflow
+ 7.⁠ ⁠Quadratic Equation Workflow
+ 8.⁠ ⁠Review Reply Workflow
+ 9.⁠ ⁠X Post Generator
+10.⁠ ⁠Basic Chatbot
+11.⁠ ⁠Persistence and Conversation Management
+
 
 Additional Implementations
 - LangGraph Backend
